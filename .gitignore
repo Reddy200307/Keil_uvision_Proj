@@ -1,0 +1,11 @@
+# Keil uVision Build Artifacts
+Objects/
+Listings/
+
+# User-specific Settings (Window positions, open files)
+*.uvopt
+*.uvgui.*
+*.bak
+*.dep
+JLinkLog.txt
+*.map
